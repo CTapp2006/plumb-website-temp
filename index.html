@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Plumbing & Heating Solutions | Your Business Name</title>
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=DM+Serif+Display&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- ========== NAVBAR ========== -->
+    <header class="navbar_wrapper">
+      <div class="navbar-topbar">
+        <div class="topbar-left">
+          <span class="topbar-text">Reliable, Efficient & Cost-effective – Your Town, Your County</span>
+        </div>
+        <div class="topbar-right">
+          <a class="topbar-link" href="tel:01onal234567">Call: 01onal 234567</a>
+        </div>
+      </div>
+      <div class="navbar-main">
+        <a href="/" class="navbar_logo-link">
+          <span class="logo-text">Your <span class="logo-highlight">Plumbing.</span></span>
+        </a>
+        <nav class="navbar_menu">
+          <a href="#services" class="navbar_link">Services</a>
+          <a href="#about" class="navbar_link">About Us</a>
+          <a href="#book" class="navbar_link">Book Online</a>
+          <a href="#contact" class="navbar_link">Contact</a>
+        </nav>
+        <div class="navbar_cta">
+          <a href="#book" class="btn btn--primary">Request an Estimate</a>
+        </div>
+        <button class="mobile-menu-btn" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="main-wrapper">
+
+      <!-- ========== HERO ========== -->
+      <section class="hero">
+        <div class="container">
+          <div class="hero__badge">Expert Plumbers in Your Area</div>
+          <h1 class="hero__title">
+            Modern Plumbing<br>& Heating Solutions
+          </h1>
+          <p class="hero__subtitle">
+            Your trusted, family-owned plumbing & heating partner. We specialise in repairs, installations, and maintenance — ensuring top-quality service every time.
+          </p>
+          <div class="hero__actions">
+            <a href="#services" class="btn btn--primary btn--lg">View Services</a>
+            <a href="#book" class="btn btn--outline btn--lg">Get a Quote</a>
+          </div>
+        </div>
+        <div class="hero__image-wrap">
+          <div class="container">
+            <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&q=80&w=1400" alt="Modern bathroom plumbing" class="hero__image" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== SERVICES SLIDER ========== -->
+      <section class="services" id="services">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">What We Do</span>
+            <h2 class="section-title">Our Services</h2>
+          </div>
+        </div>
+
+        <div class="slider-wrapper">
+          <div class="swiper services-swiper">
+            <div class="swiper-wrapper">
+
+              <div class="swiper-slide">
+                <div class="service-card">
+                  <div class="service-card__img-wrap">
+                    <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800" alt="Boiler Repair" class="service-card__img" />
+                  </div>
+                  <div class="service-card__body">
+                    <h3 class="service-card__title">Boiler Repair & Service</h3>
+                    <p class="service-card__text">Fast, reliable boiler repairs and servicing. We diagnose faults quickly and get your heating back up and running with minimal disruption.</p>
+                    <a href="#" class="btn btn--dark">View Boiler Services</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="service-card">
+                  <div class="service-card__img-wrap">
+                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&q=80&w=800" alt="Leak Repair" class="service-card__img" />
+                  </div>
+                  <div class="service-card__body">
+                    <h3 class="service-card__title">Leak & Burst Repair</h3>
+                    <p class="service-card__text">Got a burst pipe or a leaking toilet? We find and repair hidden leaks in your plumbing, fixed the first time to limit disruption.</p>
+                    <a href="#" class="btn btn--dark">Book a Repair</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="service-card">
+                  <div class="service-card__img-wrap">
+                    <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&q=80&w=800" alt="Bathroom Installations" class="service-card__img" />
+                  </div>
+                  <div class="service-card__body">
+                    <h3 class="service-card__title">Bathroom Installations</h3>
+                    <p class="service-card__text">From full bathroom refits to new suite installations, heated towel rails and tiling — we handle every detail to a professional standard.</p>
+                    <a href="#" class="btn btn--dark">Explore Bathrooms</a>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="slider-nav">
+            <button class="slider-btn slider-prev" aria-label="Previous">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </button>
+            <div class="swiper-pagination services-pagination"></div>
+            <button class="slider-btn slider-next" aria-label="Next">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== VALUES ========== -->
+      <section class="values" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Why Choose Us</span>
+            <h2 class="section-title">Our Core Values</h2>
+          </div>
+          <div class="values-grid">
+            <div class="value-card">
+              <div class="value-card__number">01</div>
+              <h3 class="value-card__title">Free Estimates</h3>
+              <p class="value-card__text">It's free to request an estimate and expert advice — our friendly team is always happy to help.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__number">02</div>
+              <h3 class="value-card__title">No Hidden Costs</h3>
+              <p class="value-card__text">We believe in transparent pricing without unnecessary charges or unexpected fees.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__number">03</div>
+              <h3 class="value-card__title">Trustworthy Advice</h3>
+              <p class="value-card__text">No sales talk — just honest, engineer-led expertise driven by excellence, care, and dedication.</p>
+            </div>
+            <div class="value-card">
+              <div class="value-card__number">04</div>
+              <h3 class="value-card__title">Local & Independent</h3>
+              <p class="value-card__text">Proudly family-owned and community-driven, serving our local area with pride.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== TESTIMONIALS ========== -->
+      <section class="testimonials" id="testimonials">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Reviews</span>
+            <h2 class="section-title">What Our Customers Say</h2>
+          </div>
+          <div class="testimonials-grid">
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <h3 class="testimonial-card__heading">Professional and efficient</h3>
+              <p class="testimonial-card__quote">"Replaced our water heater quickly and professionally. Great communication throughout the process. Couldn't be happier with the service. Highly recommend."</p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">J</div>
+                <div>
+                  <h4 class="author-name">John D.</h4>
+                  <p class="author-location">Your Town, UK</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <h3 class="testimonial-card__heading">Excellent standard of work</h3>
+              <p class="testimonial-card__quote">"The team arrived on time and worked hard all day in a professional and careful manner. Excellent job from start to finish. Would definitely use again."</p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">S</div>
+                <div>
+                  <h4 class="author-name">Sarah M.</h4>
+                  <p class="author-location">Your Town, UK</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <h3 class="testimonial-card__heading">Fast diagnosis & repair</h3>
+              <p class="testimonial-card__quote">"Turned up quickly, kept me informed throughout. Polite, professional and knowledgeable. Diagnosed the problem and fitted a new boiler in no time."</p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">I</div>
+                <div>
+                  <h4 class="author-name">Ian P.</h4>
+                  <p class="author-location">Your Town, UK</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-card">
+              <div class="testimonial-card__stars">
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+              </div>
+              <h3 class="testimonial-card__heading">Brilliant & knowledgeable</h3>
+              <p class="testimonial-card__quote">"Called for help and they sent someone out the same day. The engineer was brilliant — looked everything over, tested it and solved the problem on the spot. Top service!"</p>
+              <div class="testimonial-card__author">
+                <div class="author-avatar">G</div>
+                <div>
+                  <h4 class="author-name">Gemma R.</h4>
+                  <p class="author-location">Your Town, UK</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== STATS ========== -->
+      <section class="stats">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-label">Our Track Record</span>
+            <h2 class="section-title">Excellence by the Numbers</h2>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h3 class="stat-card__number" data-target="10">0</h3>
+              <p class="stat-card__label">Years of Experience</p>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-card__number" data-target="4.9" data-decimal="true">0</h3>
+              <p class="stat-card__label">Google Reviews Rating</p>
+              <span class="stat-card__suffix">/ 5</span>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-card__number" data-target="10000">0</h3>
+              <p class="stat-card__label">Successful Call Outs</p>
+              <span class="stat-card__suffix">+</span>
+            </div>
+            <div class="stat-card">
+              <h3 class="stat-card__number" data-target="10">0</h3>
+              <p class="stat-card__label">Professional Engineers</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CTA ========== -->
+      <section class="cta" id="contact">
+        <div class="container" id="book">
+          <div class="cta__inner">
+            <h2 class="cta__title">Ready to Upgrade Your Heating?</h2>
+            <p class="cta__text">Contact us today to book your boiler service or request a free estimate. Your local specialist plumbing company.</p>
+            <div class="cta__actions">
+              <a href="tel:01234567890" class="btn btn--white btn--lg">Call: 01234 567 890</a>
+              <a href="#" class="btn btn--outline-white btn--lg">Book Online</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== FOOTER ========== -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__inner">
+            <div class="footer__brand">
+              <span class="logo-text">Your <span class="logo-highlight">Plumbing.</span></span>
+              <p class="footer__tagline">Family-owned plumbing & heating specialists serving your local area.</p>
+            </div>
+            <div class="footer__links">
+              <h4>Quick Links</h4>
+              <a href="#services">Services</a>
+              <a href="#about">About Us</a>
+              <a href="#testimonials">Reviews</a>
+              <a href="#contact">Contact</a>
+            </div>
+            <div class="footer__links">
+              <h4>Services</h4>
+              <a href="#">Boiler Repair</a>
+              <a href="#">Leak Repair</a>
+              <a href="#">Bathroom Installs</a>
+              <a href="#">Heating Systems</a>
+            </div>
+            <div class="footer__links">
+              <h4>Contact</h4>
+              <a href="tel:01234567890">01234 567 890</a>
+              <a href="#">Your Town, Your County</a>
+            </div>
+          </div>
+          <div class="footer__bottom">
+            <p>&copy; 2026 Your Plumbing & Heating Ltd. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
