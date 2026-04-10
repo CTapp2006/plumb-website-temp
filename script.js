@@ -162,4 +162,69 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+
+  // ===== N8N LEAD FORM SUBMISSION =====
+  // -------------------------------------------------------
+  //  HOW TO SET UP:
+  //  1. In n8n, swap the Form Trigger for a Webhook node (POST)
+  //     OR keep the Form Trigger and use its webhook URL
+  //  2. Copy the Production Webhook URL
+  //  3. Paste it below replacing YOUR_N8N_WEBHOOK_URL
+  //  4. Activate the workflow in n8n
+  // -------------------------------------------------------
+  const N8N_WEBHOOK_URL = 'http://localhost:5678/webhook-test/plumbing-lead';
+
+  const submitBtn = document.getElementById('submit-lead');
+  if (submitBtn) {
+    submitBtn.addEventListener('click', async () => {
+      // Gather form data — field names match n8n workflow
+      const Name = document.getElementById('name').value.trim();
+      const Email = document.getElementById('email').value.trim();
+      const Company = document.getElementById('company').value.trim();
+      const Service = document.getElementById('service').value;
+      const Message = document.getElementById('message').value.trim();
+
+      // Basic validation
+      if (!Name || !Email || !Service || !Message) {
+        alert('Please fill in all required fields.');
+        return;
+      }
+
+      const payload = {
+        Name,
+        Email,
+        Company,
+        Service,
+        Message,
+        submittedAt: new Date().toISOString(),
+        source: window.location.href,
+      };
+
+      // Show loading state
+      submitBtn.classList.add('btn--loading');
+      submitBtn.textContent = 'Submitting...';
+
+      try {
+        await fetch(N8N_WEBHOOK_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+
+        // Log to console for testing
+        console.log('Lead submitted:', payload);
+
+        // Show success
+        document.getElementById('lead-form-fields').style.display = 'none';
+        document.getElementById('form-success').style.display = 'block';
+
+      } catch (err) {
+        console.error('Form submission error:', err);
+        alert('Something went wrong. Please call us directly or try again.');
+        submitBtn.classList.remove('btn--loading');
+        submitBtn.textContent = 'Submit Request';
+      }
+    });
+  }
+
 });
